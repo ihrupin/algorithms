@@ -4,21 +4,6 @@ This repo is a collection of algorithm examples. Each Kotlin example is a single
 [Kotlin script](https://kotlinlang.org/docs/command-line.html#run-scripts) (`*.kts`) that you can
 run directly, with no project or build step required.
 
-```
-Sorting/InsertionSort/insertion_sort.kts
-Sorting/QuickSort/quick_sort.kts
-Sorting/MergeSort/merge_sort.kts
-Sorting/BubbleSort/bubble_sort.kts
-Searching/Binary_search/binary_search.kts
-Graph/Dijkstra/dijkstra.kts
-Graph/Is_graph_has_cirles/is_graph_has_circles.kts
-Linked_List/Reverse_a_linked_list/reverse_a_linked_list.kts
-Linked_List/Reverse_a_linked_list_in_groups_of_a_given_size/reverse_a_linked_list_in_groups_of_a_given_size.kts
-Recursion/recursion.kts
-Divide_and_Conquer/divide_and_conquer.kts
-Dynamic_Programming/Longest_Common_Subsequence/longest_common_subsequence.kts
-```
-
 ## Running a Kotlin script
 
 You need the Kotlin command-line compiler. On macOS with Homebrew:
@@ -33,7 +18,7 @@ brew install kotlin
 Then run any example by pointing `kotlinc` at its `.kts` file:
 
 ```bash
-kotlinc -script Sorting/InsertionSort/insertion_sort.kts
+kotlinc -script Sorting/InsertionSort/InsertionSort.kts
 ```
 
 A shorter `kotlin <file>.kts` also works on most installs, but on recent Kotlin versions it prints
