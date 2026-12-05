@@ -16,11 +16,8 @@ Linked_List/Reverse_a_linked_list/reverse_a_linked_list.kts
 Linked_List/Reverse_a_linked_list_in_groups_of_a_given_size/reverse_a_linked_list_in_groups_of_a_given_size.kts
 Recursion/recursion.kts
 Divide_and_Conquer/divide_and_conquer.kts
-Dynamic_Programming/Longest_Common_Subsequence/kotlin/longest_common_subsequence.kts
+Dynamic_Programming/Longest_Common_Subsequence/longest_common_subsequence.kts
 ```
-
-Some topics also have examples in other languages (e.g. `Dynamic_Programming/Longest_Common_Subsequence/python`)
-— run those with the usual tools for that language.
 
 ## Running a Kotlin script
 
